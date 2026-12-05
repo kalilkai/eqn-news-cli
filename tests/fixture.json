@@ -1,0 +1,4 @@
+{"items":[
+ {"no":1,"time":"2026-01-01T00:00:00Z","source":"Example Exchange","zh":"示例交易所將上線 FOO","en":"Example Exchange listing: FOO","coins":["FOO"],"source_url":"https://example.com/a","url":"https://eqn.news/example/1"},
+ {"no":2,"time":"2026-01-01T01:00:00Z","source":"Price Monitor","zh":"BAR 上漲","en":"BAR +5% in 10s","coins":["BAR"],"source_url":null,"url":"https://eqn.news/example/2"}
+]}
